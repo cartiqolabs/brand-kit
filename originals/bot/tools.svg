@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <symbol id="lock" viewBox="0 0 16 16">
+    <path fill="#ada1f8" d="M5 1h6v2h2v5H3V3h2zM5 3v4h6V3z" fill-rule="evenodd"/>
+    <path fill="#7864c8" d="M1 7h14v8H1z"/><path fill="#c0b7ff" d="M1 6h13v7H1z"/>
+    <path fill="#39305b" d="M6 8h3v2H8v2H7v-2H6z"/><path fill="#fff" d="M2 7h2v1H2z"/>
+  </symbol>
+  <symbol id="star" viewBox="0 0 16 16">
+    <path fill="#ca7846" d="M7 1h2v2h1v2h5v3h-2v2h-2v2h1v3h-2v-1H6v1H3v-4h1V9H2V7H1V5h5V3h1z"/>
+    <path fill="#ffce78" d="M7 1h2v3h1v1h5v1h-2v2h-2v2h-1v1h1v2H9v-1H6v1H4v-3h1V9H4V8H3V6H1V5h5V4h1z"/>
+    <path fill="#fff5c3" d="M4 5h4v1H4z"/>
+  </symbol>
+  <symbol id="gift" viewBox="0 0 16 16">
+    <path fill="#7655b6" d="M2 6h12v9H2z"/><path fill="#b9a2ff" d="M2 9h11v5H2zM1 5h14v3H1z"/>
+    <path fill="#ff9d79" d="M3 1h3v1h1v1h2V2h1V1h3v4H9v10H7V5H3z"/>
+    <path fill="#ffdfaa" d="M4 2h2v2H4zm6 0h2v2h-2zM7 5h2v3H7z"/>
+  </symbol>
+  <symbol id="speaker" viewBox="0 0 16 16">
+    <path fill="#7864c8" d="M1 5h5V4h2V3h2V2h2v11h-2v-1H8v-1H5v4H3v-4H1z"/>
+    <path fill="#beb0ff" d="M1 5h5V4h2V3h2v8H8v-1H6V9H1z"/>
+    <path fill="#ffb982" d="M13 3h2v2h-2zm1 3h2v2h-2zm-1 3h2v2h-2z"/>
+  </symbol>
+  <symbol id="zap" viewBox="0 0 16 16">
+    <path fill="#7460c6" d="M1 10h4v5H1zm5-5h4v10H6zm5-4h4v14h-4z"/>
+    <path fill="#c3baff" d="M1 10h3v4H1zm5-5h3v9H6z"/><path fill="#ffbd89" d="M11 1h3v13h-3z"/>
+  </symbol>
+  <symbol id="sparkle" viewBox="0 0 16 16">
+    <path fill="#aa95ff" d="M5 3h2v3h1v1h2v1h1v2H8v1H7v3H5v-3H4v-1H1V8h2V7h1V6h1z"/>
+    <path fill="#f3edff" d="M5 7h2v3H5z"/><path fill="#ffbe85" d="M12 1h1v2h2v1h-2v2h-1V4h-2V3h2zm0 11h2v2h-2z"/>
+  </symbol>
+</svg>

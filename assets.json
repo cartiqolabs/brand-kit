@@ -1,0 +1,234 @@
+[
+  {
+    "product": "bot",
+    "type": "mascot",
+    "mode": "bot/wave",
+    "w": 1024,
+    "h": 928,
+    "path": "bot/mascot/wave.png"
+  },
+  {
+    "product": "bot",
+    "type": "mascot",
+    "mode": "bot/smile",
+    "w": 1024,
+    "h": 928,
+    "path": "bot/mascot/smile.png"
+  },
+  {
+    "product": "bot",
+    "type": "mascot",
+    "mode": "bot/wink",
+    "w": 1024,
+    "h": 928,
+    "path": "bot/mascot/wink.png"
+  },
+  {
+    "product": "bot",
+    "type": "mascot",
+    "mode": "bot/mark",
+    "w": 1024,
+    "h": 896,
+    "path": "bot/mascot/mark.png"
+  },
+  {
+    "product": "bot",
+    "type": "avatar",
+    "mode": "night",
+    "w": 1024,
+    "h": 1024,
+    "path": "bot/avatar/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "desktop",
+    "mode": "night",
+    "w": 3840,
+    "h": 2160,
+    "path": "bot/desktop/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "phone",
+    "mode": "night",
+    "w": 1440,
+    "h": 3200,
+    "path": "bot/phone/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "discord",
+    "mode": "night",
+    "w": 1920,
+    "h": 1080,
+    "path": "bot/discord/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "github",
+    "mode": "night",
+    "w": 1280,
+    "h": 640,
+    "path": "bot/github/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "social",
+    "mode": "night",
+    "w": 1500,
+    "h": 500,
+    "path": "bot/social/night.png"
+  },
+  {
+    "product": "bot",
+    "type": "avatar",
+    "mode": "day",
+    "w": 1024,
+    "h": 1024,
+    "path": "bot/avatar/day.png"
+  },
+  {
+    "product": "bot",
+    "type": "desktop",
+    "mode": "day",
+    "w": 3840,
+    "h": 2160,
+    "path": "bot/desktop/day.png"
+  },
+  {
+    "product": "bot",
+    "type": "phone",
+    "mode": "day",
+    "w": 1440,
+    "h": 3200,
+    "path": "bot/phone/day.png"
+  },
+  {
+    "product": "bot",
+    "type": "discord",
+    "mode": "day",
+    "w": 1920,
+    "h": 1080,
+    "path": "bot/discord/day.png"
+  },
+  {
+    "product": "bot",
+    "type": "github",
+    "mode": "day",
+    "w": 1280,
+    "h": 640,
+    "path": "bot/github/day.png"
+  },
+  {
+    "product": "bot",
+    "type": "social",
+    "mode": "day",
+    "w": 1500,
+    "h": 500,
+    "path": "bot/social/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "mascot",
+    "mode": "anchor/diver",
+    "w": 960,
+    "h": 960,
+    "path": "anchor/mascot/diver.png"
+  },
+  {
+    "product": "anchor",
+    "type": "avatar",
+    "mode": "night",
+    "w": 1024,
+    "h": 1024,
+    "path": "anchor/avatar/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "desktop",
+    "mode": "night",
+    "w": 3840,
+    "h": 2160,
+    "path": "anchor/desktop/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "phone",
+    "mode": "night",
+    "w": 1440,
+    "h": 3200,
+    "path": "anchor/phone/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "discord",
+    "mode": "night",
+    "w": 1920,
+    "h": 1080,
+    "path": "anchor/discord/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "github",
+    "mode": "night",
+    "w": 1280,
+    "h": 640,
+    "path": "anchor/github/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "social",
+    "mode": "night",
+    "w": 1500,
+    "h": 500,
+    "path": "anchor/social/night.png"
+  },
+  {
+    "product": "anchor",
+    "type": "avatar",
+    "mode": "day",
+    "w": 1024,
+    "h": 1024,
+    "path": "anchor/avatar/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "desktop",
+    "mode": "day",
+    "w": 3840,
+    "h": 2160,
+    "path": "anchor/desktop/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "phone",
+    "mode": "day",
+    "w": 1440,
+    "h": 3200,
+    "path": "anchor/phone/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "discord",
+    "mode": "day",
+    "w": 1920,
+    "h": 1080,
+    "path": "anchor/discord/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "github",
+    "mode": "day",
+    "w": 1280,
+    "h": 640,
+    "path": "anchor/github/day.png"
+  },
+  {
+    "product": "anchor",
+    "type": "social",
+    "mode": "day",
+    "w": 1500,
+    "h": 500,
+    "path": "anchor/social/day.png"
+  }
+]
