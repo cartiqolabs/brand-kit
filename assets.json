@@ -238,5 +238,21 @@
     "w": 1500,
     "h": 500,
     "path": "anchor/social/day.png"
+  },
+  {
+    "product": "bot-anchor",
+    "type": "announcement",
+    "mode": "title",
+    "w": 2160,
+    "h": 810,
+    "path": "announcements/CARTIQO-Bot-Anchor.png"
+  },
+  {
+    "product": "bot-anchor",
+    "type": "announcement",
+    "mode": "art",
+    "w": 2160,
+    "h": 810,
+    "path": "announcements/CARTIQO-Bot-Anchor-art.png"
   }
 ]

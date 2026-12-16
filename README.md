@@ -4,6 +4,10 @@
 
 ![Bot and Anchor in both colour modes](preview.png)
 
+## Discord announcement
+
+[Bot & Anchor banner](announcements/CARTIQO-Bot-Anchor.png) · [Artwork without text](announcements/CARTIQO-Bot-Anchor-art.png) · 2160 × 810 px
+
 ## Choose a file
 
 For the transparent Bot head, upload [discord-head.png](bot/avatar/discord-head.png) at minimum zoom. The antenna and both earpieces fit inside the circular crop.
