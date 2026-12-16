@@ -6,6 +6,8 @@
 
 ## Choose a file
 
+For the transparent Bot head, upload [discord-head.png](bot/avatar/discord-head.png) at minimum zoom. The antenna and both earpieces fit inside the circular crop.
+
 | Use | Bot | Anchor | Pixels |
 | --- | --- | --- | --- |
 | Profile picture, square with room for a circular crop | [Bot](bot/avatar/) | [Anchor](anchor/avatar/) | 1024 × 1024 |

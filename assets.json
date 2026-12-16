@@ -34,6 +34,14 @@
   {
     "product": "bot",
     "type": "avatar",
+    "mode": "transparent",
+    "w": 1024,
+    "h": 1024,
+    "path": "bot/avatar/discord-head.png"
+  },
+  {
+    "product": "bot",
+    "type": "avatar",
     "mode": "night",
     "w": 1024,
     "h": 1024,
