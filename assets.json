@@ -42,6 +42,14 @@
   {
     "product": "bot",
     "type": "avatar",
+    "mode": "topgg",
+    "w": 512,
+    "h": 512,
+    "path": "bot/avatar/topgg.png"
+  },
+  {
+    "product": "bot",
+    "type": "avatar",
     "mode": "night",
     "w": 1024,
     "h": 1024,

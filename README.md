@@ -10,6 +10,8 @@
 
 ## Choose a file
 
+For the Top.gg Bot profile, use [topgg.png](bot/avatar/topgg.png) (512 × 512 px).
+
 For the transparent Bot head, upload [discord-head.png](bot/avatar/discord-head.png) at minimum zoom. The antenna and both earpieces fit inside the circular crop.
 
 | Use | Bot | Anchor | Pixels |
